@@ -6,28 +6,28 @@ Foodie's Hub is a simple and responsive restaurant website created using HTML, C
 
 ✨ Features
 
-Responsive navigation bar
+--Responsive navigation bar
 
-Image carousel
+--Image carousel
 
-About Us section
+--About Us section
 
-Food menu with cards
+--Food menu with cards
 
-Our Services section
+--Our Services section
 
-FAQ section
+--FAQ section
 
-Contact form
+--Contact form
 
-Footer with social media icons
+--Footer with social media icons
 
 🛠️ Technologies Used
 
-HTML5
+-->HTML5
 
-Bootstrap 5.3.9
+-->Bootstrap 5.3.9
 
-Bootstrap Icons
+-->Bootstrap Icons
 
 <img width="1920" height="1080" alt="Screenshot 2026-12-09 114657" src="https://github.com/user-attachments/assets/bf6e20fb-249d-46c6-81d4-77507aef2677" />
